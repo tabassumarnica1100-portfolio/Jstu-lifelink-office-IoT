@@ -19,7 +19,7 @@
     "discord-bot",
     "typescript"
   ],
-  "author": "Rahad",
+  "author": "Arnica Tabassum",
   "license": "MIT",
   "dependencies": {
     "@google/generative-ai": "^0.21.0",

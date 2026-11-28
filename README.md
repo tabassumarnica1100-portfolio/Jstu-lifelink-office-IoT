@@ -1,9 +1,43 @@
-# 🏢 SUST LifeLink — Office IoT Monitoring System
+# 🏢 JSTU LifeLink — Office IoT Monitoring System
 
-A real-time monitoring and alert system for fans and lights in a small three-room office. The system tracks the live state of every device, measures today's energy use, sends an immediate alert on Discord when devices are left on after hours or running too long, and ships with a top-down SVG floor plan that matches the room layout.
+<div align="center">
 
-> 🏆 Built for **Hackathon TECHATHON NATIONALS 2026 (Preliminary Round)**
-> 🧪 Team name: **SUST LifeLink**
+![Project Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=20232A)
+![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-Realtime-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+
+**A smart, real-time office monitoring and energy-management solution built with Node.js, React, Socket.IO, and Discord.**
+
+[Features](#key-features) • [Screenshots](#screenshots) • [Quick Start](#project-setup-and-running-guide) • [System Design](#system-design) • [Author](#author)
+
+</div>
+
+## 🌟 Overview
+
+**JSTU LifeLink** monitors fans and lights across three office rooms, displays live power consumption, estimates daily energy usage, detects after-hours activity, identifies unusually long runtimes, and delivers instant Discord alerts.
+
+## ✨ Key Features
+
+- ⚡ Real-time device and power updates through Socket.IO
+- 💡 Interactive dashboard for fans and lights
+- 🏢 Three-room office layout with live status visualization
+- 📊 Daily kWh estimates and power-history charts
+- 🚨 After-hours and continuous-runtime alert engine
+- 🤖 Discord bot with status, usage, room, and alert commands
+- 🔌 Arduino/relay-ready HTTP integration
+- 🎯 Built-in IoT simulator for local demonstrations
+
+## 🖥️ Screenshots
+
+> Add live dashboard screenshots here for a polished portfolio presentation.
+
+```
+docs/
+├── system-design.jpeg
+└── circuit.png
+```
 
 ---
 
@@ -13,7 +47,7 @@ A real-time monitoring and alert system for fans and lights in a small three-roo
 2. [System design](#system-design)
 3. [Circuit design](#circuit-design)
 4. [Backend and frontend implementation](#backend-and-frontend-implementation)
-5. [Team](#team)
+5. [Author](#author)
 
 ---
 
@@ -43,8 +77,8 @@ Optional (only needed if you run the Discord bot):
 ## 2. Clone the repository
 
 ```bash
-git clone https://github.com/Rahad0Islam/IOT_PRELI.git
-cd IOT_PRELI
+git clone https://github.com/tabassumarnica1100-portfolio/Jstu-lifelink-office-IoT.git
+cd Jstu-lifelink-office-IoT
 ```
 
 You will see three folders at the root:
@@ -193,7 +227,7 @@ npm run preview       # Serve the production bundle locally
 ### 6.1 Create a Discord application
 
 1. Go to the [Discord Developer Portal](https://discord.com/developers/applications).
-2. Click **New Application** → name it (e.g. `SUST LifeLink Bot`).
+2. Click **New Application** → name it (e.g. `JSTU LifeLink Bot`).
 3. Open the **Bot** tab → click **Add Bot** → copy the token.
 4. Under **Privileged Gateway Intents**, enable **Message Content Intent** (the bot reads message text for `!commands`).
 5. Under **OAuth2 → URL Generator**, tick `bot` and `Send Messages`, then open the generated URL to invite the bot to your server.
@@ -482,7 +516,7 @@ front-end/src/
 │   ├── DashboardPage.tsx             Live overview (default route "/")
 │   ├── RoomPage.tsx                  /rooms/:room — one room, focused
 │   ├── AlertsPage.tsx                /alerts — active alerts list
-│   └── AboutPage.tsx                 /about — project metadata
+│   └── AboutPage.tsx                 /about — project metadata, author information, and technologies used.
 ├── components/
 │   ├── SummaryCards.tsx              Live Power · Today (kWh) · Active/Alerts
 │   ├── PowerMeter.tsx                SVG gauge + Today/Cap Stat row
@@ -587,7 +621,7 @@ The connection status is exposed via `ConnectionStatus` (a green/red dot in the 
 - **DashboardPage** (`/`): the default view, described above.
 - **RoomPage** (`/rooms/:room`): one room, larger cards, focus mode.
 - **AlertsPage** (`/alerts`): every active alert in a long list, severity-coloured.
-- **AboutPage** (`/about`): project metadata — competition name, team, technologies used.
+- **AboutPage** (`/about`): project metadata, author information, and technologies used.
 
 ### Overall application workflow
 
@@ -599,19 +633,21 @@ The connection status is exposed via `ConnectionStatus` (a green/red dot in the 
 
 ---
 
-# Team
+# Author
 
-Competition: **Hackathon TECHATHON NATIONALS 2026 (Preliminary Round)**
+<table>
+  <tr>
+    <td align="center" width="220">
+      <strong>Arnica Tabassum</strong>
+    </td>
+  </tr>
+</table>
 
-Team name: **SUST LifeLink**
+- **Department:** Department of CSE
+- **University:** Jamalpur Science and Technology University
+- **Project:** JSTU LifeLink — Office IoT Monitoring System
+- **GitHub:** [@tabassumarnica1100-portfolio](https://github.com/tabassumarnica1100-portfolio)
 
-Team members:
-
-| Name | Role |
-| --- | --- |
-| **Autanu Datta** | Team Leader |
-| **Rahad Islam** | Member |
-| **Iftakharul Alam Tarit** | Member |
-| **Taposh Ghosh** | Member |
-
-Thank you for reviewing our work. 🚀
+<p align="center">
+  <strong>Built with dedication for smart offices and efficient energy monitoring.</strong>
+</p>
